@@ -56,3 +56,11 @@ Running log of AI interactions and the modifications made while building this si
 **Interaction:** Shared the Artifact 5 spec ("The Moonshot"). Chose to go solo and grow the Trailhead Gym Log and Coach into a full-stack app: accounts, offline-first sync, the coach in the app, and gym friends. Claude scaffolded a new repo, [saeedesparza/trailhead](https://github.com/saeedesparza/trailhead), with `PLAN.md` (milestones split into single-session tasks), `CLAUDE.md`, `LOG.md`, a Vite + TypeScript skeleton with tests, a Supabase schema, and a Pages deploy workflow.
 
 **Changes here:** Card 05 swapped the "AI Pair-Programming Retro" placeholder for Trailhead (in progress), with a Week 6 progress note and links to the repo, plan, and log.
+
+## 2026-11-28 — Artifact 5 (Week 8 checkpoint)
+
+**Tool used:** Claude Code CLI
+
+**Interaction:** Shared the Artifact 5 spec again for the Week 8 checkpoint. Claude checked the Trailhead repo and pointed out that nothing had landed since Nov 15 and M1 (due Nov 22) hadn't started. I chose to build M1 now rather than only update the card. Claude built M1.1–M1.4 in [saeedesparza/trailhead](https://github.com/saeedesparza/trailhead): an IndexedDB store with a sync outbox, the Today/History/Lifts views ported from Artifact 2, merge-style import/export, and a one-tap bring-over from the old gym log. It verified the work with unit tests and a Playwright run in a real browser. It also re-dated `PLAN.md` and cut the friends feed. The repo's `LOG.md` has the details.
+
+**Changes here:** Card 05 got a Week 8 progress note and a "try it" link. The friends sentence is gone from its description. Card 04's "Shipped (Nov 8)" note and live stamp (my earlier edit) are committed separately.

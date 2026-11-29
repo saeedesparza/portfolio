@@ -141,8 +141,8 @@
       <p class="card-text">
         My gym log and coach from Artifacts 2 and 3, grown into a real full-stack app. It has accounts,
         and it saves to the phone first and syncs once there&rsquo;s signal, so logging still works in a
-        gym basement. The weekly coach runs from a button in the app, and gym friends can see each
-        other&rsquo;s PRs. My old gym-log export imports, so my history comes with me.
+        gym basement. The weekly coach runs from a button in the app. My old gym-log history comes
+        with me.
       </p>
       <p class="card-text">
         <strong>Progress (Nov 15, Week 6):</strong> scaffolded. The plan is split into single-session
@@ -151,7 +151,16 @@
         a Postgres schema with row-level security, and auto-deploy to Pages. Next up: the offline app
         (Nov 22), then accounts and sync (Nov 29), then the coach, friends, and real users (Dec 6).
       </p>
+      <p class="card-text">
+        <strong>Progress (Nov 28, Week 8):</strong> behind, but moving. Nothing landed in Week 7, so
+        the offline app slipped a week. It&rsquo;s built now. Logging, history, and lifts run on IndexedDB
+        in the browser, and every edit also goes into an outbox for sync to send later. Reloading
+        mid-workout loses nothing, and my old gym log comes over in one tap. 33 unit tests and a 19-step
+        browser test pass. I re-dated the plan and cut the friends feed, which was first on the cut list I
+        wrote at the start. Next: installable and offline on my phone (Dec 2), then accounts and sync (Dec 6).
+      </p>
       <div class="card-links">
+        <a href="https://saeedesparza.github.io/trailhead/" class="card-link">try it &rarr;</a>
         <a href="https://github.com/saeedesparza/trailhead" class="card-link">repo &rarr;</a>
         <a href="https://github.com/saeedesparza/trailhead/blob/main/PLAN.md" class="card-link">plan &rarr;</a>
         <a href="https://github.com/saeedesparza/trailhead/blob/main/LOG.md" class="card-link">log &rarr;</a>
