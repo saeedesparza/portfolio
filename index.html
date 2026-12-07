@@ -137,7 +137,7 @@
     <div class="card-body">
       <span class="stamp stamp--progress">ON&nbsp;THE&nbsp;WAY</span>
       <h2 class="card-title">Artifact 5 &mdash; Trailhead (the moonshot)</h2>
-      <p class="card-meta">status: <strong>in progress</strong> &middot; solo &middot; built with: Vite / TypeScript / Supabase / Claude API / Claude Code</p>
+      <p class="card-meta">status: <strong>in progress, core live</strong> &middot; solo &middot; built with: Vite / TypeScript / Supabase / Claude API / Claude Code</p>
       <p class="card-text">
         My gym log and coach from Artifacts 2 and 3, grown into a real full-stack app. It has accounts,
         and it saves to the phone first and syncs once there&rsquo;s signal, so logging still works in a
@@ -158,6 +158,17 @@
         mid-workout loses nothing, and my old gym log comes over in one tap. 33 unit tests and a 19-step
         browser test pass. I re-dated the plan and cut the friends feed, which was first on the cut list I
         wrote at the start. Next: installable and offline on my phone (Dec 2), then accounts and sync (Dec 6).
+      </p>
+      <p class="card-text">
+        <strong>Progress (Dec 6, Week 9):</strong> the core is live. Nothing landed Nov 29&ndash;Dec 5, so I
+        did it all in one long push. Trailhead now installs to the home screen and opens with no signal.
+        Accounts are optional, and a workout logged offline on my phone shows up on my laptop once I
+        reconnect. If two devices edit the same workout, the newer edit wins, and the server enforces
+        that. The coach moved from my terminal into the app, running on a server function. Code still
+        checks every reply before it's saved. Testing against a real Postgres caught a paging bug that
+        would have quietly dropped workouts, and the live project caught a permissions bug my local tests
+        couldn&rsquo;t. Next: show and tell (Dec 7), switching on the coach&rsquo;s API billing, a week of
+        real gym use on my phone, and getting friends on it by Dec 13.
       </p>
       <div class="card-links">
         <a href="https://saeedesparza.github.io/trailhead/" class="card-link">try it &rarr;</a>

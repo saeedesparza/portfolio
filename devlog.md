@@ -64,3 +64,11 @@ Running log of AI interactions and the modifications made while building this si
 **Interaction:** Shared the Artifact 5 spec again for the Week 8 checkpoint. Claude checked the Trailhead repo and pointed out that nothing had landed since Nov 15 and M1 (due Nov 22) hadn't started. I chose to build M1 now rather than only update the card. Claude built M1.1–M1.4 in [saeedesparza/trailhead](https://github.com/saeedesparza/trailhead): an IndexedDB store with a sync outbox, the Today/History/Lifts views ported from Artifact 2, merge-style import/export, and a one-tap bring-over from the old gym log. It verified the work with unit tests and a Playwright run in a real browser. It also re-dated `PLAN.md` and cut the friends feed. The repo's `LOG.md` has the details.
 
 **Changes here:** Card 05 got a Week 8 progress note and a "try it" link. The friends sentence is gone from its description. Card 04's "Shipped (Nov 8)" note and live stamp (my earlier edit) are committed separately.
+
+## 2026-12-06 — Artifact 5 (Week 9 checkpoint)
+
+**Tool used:** Claude Code CLI
+
+**Interaction:** Shared the Artifact 5 spec for the Week 9 checkpoint (week 4 of 5). Again nothing had landed since the last checkpoint, so I told Claude to build whatever was needed. In [saeedesparza/trailhead](https://github.com/saeedesparza/trailhead) it built the installable offline app (M1.5), accounts and sync on Supabase (M2), and the coach as a server function with a Coach tab (M3.1–M3.3). It also wrote a show-and-tell script (`DEMO.md`). I gave it a Supabase access token and an Anthropic key, and it set up and deployed the backend. It tested against a real Postgres locally, then against the live project and the deployed site in two browsers. Four bugs were caught before shipping; they're in the repo's `LOG.md`. The coach is deployed, but the Claude API account needs credits before it can write a review.
+
+**Changes here:** Card 05 got a Week 9 progress note, and its status now says "core live".
