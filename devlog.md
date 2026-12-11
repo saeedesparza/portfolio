@@ -72,3 +72,11 @@ Running log of AI interactions and the modifications made while building this si
 **Interaction:** Shared the Artifact 5 spec for the Week 9 checkpoint (week 4 of 5). Again nothing had landed since the last checkpoint, so I told Claude to build whatever was needed. In [saeedesparza/trailhead](https://github.com/saeedesparza/trailhead) it built the installable offline app (M1.5), accounts and sync on Supabase (M2), and the coach as a server function with a Coach tab (M3.1–M3.3). It also wrote a show-and-tell script (`DEMO.md`). I gave it a Supabase access token and an Anthropic key, and it set up and deployed the backend. It tested against a real Postgres locally, then against the live project and the deployed site in two browsers. Four bugs were caught before shipping; they're in the repo's `LOG.md`. The coach is deployed, but the Claude API account needs credits before it can write a review.
 
 **Changes here:** Card 05 got a Week 9 progress note, and its status now says "core live".
+
+## 2026-12-11 — Artifact 5 (final)
+
+**Tool used:** Claude Code CLI
+
+**Interaction:** Shared the Artifact 5 spec in the final week and asked Claude to finish it. It found that the remaining work was the scripted demo video, the final log entry, and this card. It wrote `demo/record.mjs` in [saeedesparza/trailhead](https://github.com/saeedesparza/trailhead). The script uses Playwright to record a phone and a laptop against the live site, then ffmpeg to put them side by side with captions and ffprobe to enforce the 60–120 s limit. The first recording showed a "new version is ready" banner on every screen. The cause was a CSS `display` rule overriding the `hidden` attribute, so every visitor had been seeing it since Dec 6. Claude fixed it, added an e2e check that fails without the fix, redeployed, and re-recorded (84 s). The repo's `LOG.md` has the details, including what's still unverified.
+
+**Changes here:** Card 05 is now live, with a Dec 11 "shipped" note, a demo video link, and a reflection.
